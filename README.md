@@ -94,6 +94,21 @@ and Other.
 | `pnpm db:seed`   | Insert the default categories (safe to re-run).   |
 | `pnpm db:studio` | Open Prisma Studio to browse the database.        |
 
+## Team
+
+| Member | GitHub | Role | Area they own |
+| --- | --- | --- | --- |
+| Prince Heart C. Go | [@cor-regulus](https://github.com/cor-regulus) | Database Schema & Prisma | `prisma/` |
+| Harvey Kyle T. Ybañez | [@yfby](https://github.com/yfby) | Team Lead & Backend/Database Queries | `lib/queries.ts`, `app/actions/`, `.github/`, `README.md`, and the fallback for everything else |
+| Gian L. Edralin | [@edralingian24-code](https://github.com/edralingian24-code) | UI/UX & Frontend | `components/`, `app/` pages (not `app/actions/`) |
+| Sam Kerby V. Bernales | [@kerby234](https://github.com/kerby234) | Documentation & Field Interview | `docs/` and the paper sections of `README.md` (shared with `@yfby`) |
+| Bryan Niño C. Behiga | [@NiGaBoy](https://github.com/NiGaBoy) | Testing & Validation | `scripts/` and test files |
+
+Work starts with an issue, moves to a branch, and reaches `main` through a
+reviewed pull request. See [CONTRIBUTING.md](CONTRIBUTING.md) for the workflow,
+commit format, and review rules. The same ownership is recorded in
+[.github/CODEOWNERS](.github/CODEOWNERS).
+
 ## Configuration
 
 ### Login password
