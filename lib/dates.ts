@@ -11,6 +11,11 @@ const shortDateFormatter = new Intl.DateTimeFormat("en-PH", {
   timeZone: "UTC",
 });
 
+const dateTimeFormatter = new Intl.DateTimeFormat("en-PH", {
+  dateStyle: "medium",
+  timeStyle: "short",
+});
+
 /**
  * Dates are date-only values, stored at midnight UTC so they render the same
  * regardless of the server/browser timezone.
@@ -36,6 +41,11 @@ export function formatDate(date: Date): string {
 
 export function formatShortDate(date: Date): string {
   return shortDateFormatter.format(date);
+}
+
+/** Formats a full timestamp, such as when a harvest was last reopened. */
+export function formatDateTime(date: Date): string {
+  return dateTimeFormatter.format(date);
 }
 
 export function formatDateRange(start: Date, end: Date | null): string {

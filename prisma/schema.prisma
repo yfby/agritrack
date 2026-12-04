@@ -26,6 +26,8 @@ model Harvest {
   // "ACTIVE" | "CLOSED" (kept as a string so the schema stays portable)
   status    String   @default("ACTIVE")
   notes     String?
+  // Set when a CLOSED harvest is reopened (CLOSED -> ACTIVE).
+  reopenedAt DateTime?
   createdAt DateTime @default(now())
 
   expenses Expense[]

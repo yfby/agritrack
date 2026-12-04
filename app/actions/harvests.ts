@@ -133,13 +133,18 @@ export async function setHarvestStatus(
 
   const existing = await prisma.harvest.findUnique({
     where: { id: id.data },
-    select: { id: true },
+    select: { id: true, status: true },
   });
   if (!existing) return errorState("That harvest no longer exists.");
 
+  const reopening = existing.status === "CLOSED" && status.data === "ACTIVE";
+
   await prisma.harvest.update({
     where: { id: id.data },
-    data: { status: status.data },
+    data: {
+      status: status.data,
+      ...(reopening ? { reopenedAt: new Date() } : {}),
+    },
   });
 
   revalidateHarvest(id.data);
