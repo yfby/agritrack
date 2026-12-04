@@ -6,6 +6,23 @@ costs, broken down by category, without spreadsheets.
 Built with Next.js (App Router), TypeScript, Tailwind CSS, Prisma + SQLite,
 Server Actions, and Zod.
 
+## Screenshots
+
+| Login | Empty harvest list |
+| --- | --- |
+| <img src="screenshots/4.png" alt="AgriTrack login screen" width="420"> | <img src="screenshots/5.png" alt="Empty harvest list" width="420"> |
+| Sign in with the shared app password. | A fresh install starts with no harvests. |
+
+| Harvest list | New harvest |
+| --- | --- |
+| <img src="screenshots/1.png" alt="Harvest list showing totals" width="420"> | <img src="screenshots/3.png" alt="New harvest form" width="420"> |
+| Each harvest shows its status, total spend, and expense count. | Create a harvest with a name, crop, dates, and notes. |
+
+| Harvest detail |
+| --- |
+| <img src="screenshots/2.png" alt="Harvest detail with category breakdown and expenses" width="760"> |
+| Category totals, a filterable expense list, and quick add in one place. |
+
 ## Features
 
 - **Password login** — a single app password (no username) protects every page
