@@ -50,6 +50,7 @@ export type HarvestDetailData = {
   startDate: Date;
   endDate: Date | null;
   notes: string | null;
+  reopenedAt: Date | null;
   totalCents: number;
   expenses: ExpenseView[];
 };
@@ -97,6 +98,7 @@ export async function getHarvestDetail(id: string) {
     startDate: harvest.startDate,
     endDate: harvest.endDate,
     notes: harvest.notes,
+    reopenedAt: harvest.reopenedAt,
     totalCents: expenses.reduce((sum, expense) => sum + expense.amountCents, 0),
     expenses,
   };

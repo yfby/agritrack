@@ -1,6 +1,6 @@
 import { HarvestActions } from "@/components/harvests/HarvestActions";
 import { StatusBadge } from "@/components/ui/Badges";
-import { formatDate, formatDateRange, toDateInput } from "@/lib/dates";
+import { formatDate, formatDateTime, formatDateRange, toDateInput } from "@/lib/dates";
 import { formatCurrency } from "@/lib/money";
 import type { HarvestDetailData } from "@/lib/queries";
 import { cardClass } from "@/lib/ui";
@@ -51,6 +51,9 @@ export function HarvestHeader({ harvest }: { harvest: HarvestDetailData }) {
         ) : (
           <span className="text-stone-400">No end date</span>
         )}
+        {harvest.reopenedAt ? (
+          <span>Reopened {formatDateTime(harvest.reopenedAt)}</span>
+        ) : null}
       </div>
 
       <HarvestActions

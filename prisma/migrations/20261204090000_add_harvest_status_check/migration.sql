@@ -8,7 +8,7 @@ CREATE TABLE "new_Harvest" (
     "name" TEXT NOT NULL,
     "crop" TEXT,
     "startDate" DATETIME NOT NULL,
-    "endDate" DATETIME
+    "endDate" DATETIME,
     "status" TEXT NOT NULL DEFAULT 'ACTIVE',
     "notes" TEXT,
     "createdAt" DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
